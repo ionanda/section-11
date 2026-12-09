@@ -4,7 +4,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-08T15:02:10.372355",
+    "last_updated": "2026-12-09T01:16:34.388278",
     "version": "3.5.5"
   },
   "alerts": [],
@@ -16,16 +16,16 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 5.11,
+      "ctl": 4.99,
       "atl": 0.0,
-      "tsb": 5.11,
-      "ramp_rate": -0.93,
+      "tsb": 4.99,
+      "ramp_rate": -0.91,
       "fitness_source": "From API"
     },
     "thresholds": {
       "ftp_outdoor": 223,
       "ftp_indoor": 195,
-      "eftp": 214.5,
+      "eftp": 214.3,
       "w_prime_kj": 18.1,
       "vo2max": null
     },
@@ -78,11 +78,6 @@
   "recent_activities": [],
   "wellness_data": [
     {
-      "date": "2026-12-02",
-      "resting_hr": null,
-      "hrv_sdnn": null
-    },
-    {
       "date": "2026-12-03",
       "resting_hr": null,
       "hrv_sdnn": null
@@ -109,6 +104,11 @@
     },
     {
       "date": "2026-12-08",
+      "resting_hr": null,
+      "hrv_sdnn": null
+    },
+    {
+      "date": "2026-12-09",
       "resting_hr": null,
       "hrv_sdnn": null
     }
