@@ -4,7 +4,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-16T22:21:23.694230",
+    "last_updated": "2026-12-17T02:38:05.230925",
     "version": "3.5.5"
   },
   "alerts": [],
@@ -77,11 +77,6 @@
   },
   "recent_activities": [],
   "wellness_data": [
-    {
-      "date": "2026-12-10",
-      "resting_hr": null,
-      "hrv_sdnn": null
-    },
     {
       "date": "2026-12-11",
       "resting_hr": null,
